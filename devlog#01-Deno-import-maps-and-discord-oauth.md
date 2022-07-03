@@ -23,9 +23,9 @@ export * from "https://deno.land/x/discordeno@13.0.0-rc45/plugins/mod.ts";
 export * from "https://deno.land/std@0.117.0/fmt/colors.ts";
 ```
 
-However, it becomes very hard to import dependencies if your source code is nested in multiple folders. In deno, you have to import using relative paths, so it's very easy to write `import {something} from "../../../deps.ts`.
+However, it becomes very hard to import dependencies if your source code is nested in multiple folders. In deno, you have to import using relative paths, so it's common to write `import {something} from "../../../deps.ts"`.
 
-Import maps are at the rescue :
+Import maps can solve this problem :
 
 ```js
 {
