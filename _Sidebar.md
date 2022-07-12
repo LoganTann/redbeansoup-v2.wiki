@@ -1,4 +1,4 @@
-### doc
+### documentation
 
 1. [run](./%5Bdoc%5D-run)
 2. [the dashboard](./%5Bdoc%5D-the-dashboard)
